@@ -48,9 +48,9 @@ int main()
     printf("14:30~15:30 → %s, %s, %s, %s\n", n14, n830b, n11, n1230c);
     printf("15:30~16:30 → %s, %s, %s, %s\n", n10a, n10b, n1230a, n1230b);
     printf("16:30~17:00 → %s, %s\n", n8, n830a);
-    printf("17:00~17:30 → %s, %s\n", n830b, n10a);
+    printf("17:00~17:30 → %s, %s\n", n830b, n1230c);
     printf("17:30~18:30 → %s, %s\n", n1230a, n10b);
-    printf("18:30~19:00 → %s, %s\n", n14, n1230c);
+    printf("18:30~19:00 → %s, %s\n", n14, n10a);
     printf("19:00~20:00 → %s, %s\n", n11, n1230b);
     printf("20:00~21:30 → %s, %s\n", n14, n1230c);
 
